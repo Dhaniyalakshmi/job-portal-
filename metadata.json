@@ -1,0 +1,6 @@
+{
+  "name": "Job Portal with Search & Filters",
+  "description": "A full-stack job portal where users can search, filter, view details, and bookmark jobs, featuring a modern glassmorphism dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
